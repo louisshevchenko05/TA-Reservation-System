@@ -1,0 +1,25 @@
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+config.local.php
+
+# Private data
+uploads/
+db backup (dont use)/
+ta_reservation_system_finished.sql
+
+# Server information
+phpinfo.php
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
